@@ -44,7 +44,7 @@
     "@angular/router": "^21.2.0",
     "@angular/service-worker": "^21.2.0",
     "@types/hls.js": "^1.0.0",
-    "dotenv": "^17.3.1",
+    "dotenv": "^17.4.1",
     "hls.js": "^1.6.15",
     "pg": "^8.17.2",
     "rxjs": "~7.8.0",
